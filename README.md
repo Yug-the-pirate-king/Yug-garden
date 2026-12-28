@@ -18,10 +18,11 @@ Personal portfolio and interactive web experience for **Yug Shah** (Shah Yug Vip
 
 ## Highlights & Featured Projects
 
+- **Jain Tech Import Export (Web & Automation Developer)**: Engineered responsive web architecture, technical SEO, and workflow automation pipelines at [jaintechimportexport.com](https://www.jaintechimportexport.com/).
 - **Code_Guard (VJTI Cognition Next'26 Runner Up)**: Zero-trust, local CPU-only pre-execution security firewall for AI coding agents (Claude Code, Antigravity, Cursor, Devin) using LightGBM + Python/SQLGlot AST analysis (awarded ₹13,000 cash prize to Team Code Titans).
 - **HimDrishti (Smart India Hackathon 2026)**: Polar maritime navigation decision support combining Attention-LSTM cryospheric drift models with risk-weighted A* vessel pathfinding.
 - **CyberRaksha (IIT Delhi eRaksha Finalist)**: Real-time agentic deepfake detection and multimodal forensic verification engine.
-- **SΔИKHYΔ Math Society**: Presidential leadership of flagship quantitative and game theory championships (The Matrix '26, Project Chanakya).
+- **SΔИKHYΔ Math Society & ALT EFF 2026**: Presidential leadership of flagship quantitative and game theory championships (The Matrix '26, Project Chanakya), and Event Volunteer at the All Living Things Environmental Film Festival (ALT EFF) 2026.
 
 ## Quick Start / Local Development
 

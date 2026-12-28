@@ -115,14 +115,21 @@
         "image": { "@id": "https://yugshah.xyz/#primaryimage" },
         "jobTitle": [
           "Software Developer",
+          "Web and Automation Developer",
           "Full-Stack Web Developer",
           "Computer Science & Engineering Student"
         ],
-        "description": "Software developer based in Mumbai, Mumbai Metropolitan Region (MMR), Maharashtra, India. Computer Science & Engineering student at SVKM's Shri Bhagubhai Mafatlal Polytechnic and College of Engineering.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Jain Tech Import Export",
+          "url": "https://www.jaintechimportexport.com/"
+        },
+        "description": "Software developer and Web & Automation Developer at Jain Tech Import Export, based in Mumbai, Mumbai Metropolitan Region (MMR), Maharashtra, India. Computer Science & Engineering student at SVKM's Shri Bhagubhai Mafatlal Polytechnic and College of Engineering.",
         "award": [
           "Runner Up - VJTI Cognition Next'26 (Team Code Titans, ₹13,000 Prize)",
           "Top 10 National Finalist - eRaksha Hackathon at IIT Delhi",
-          "Best Speaker in Finance - ACE Senate 2026 (BlackRock Defense)"
+          "Best Speaker in Finance - ACE Senate 2026 (BlackRock Defense)",
+          "Event Volunteer - ALT EFF 2026 (All Living Things Environmental Film Festival)"
         ],
         "address": {
           "@type": "PostalAddress",
@@ -193,6 +200,7 @@
   <!-- Google Fonts: DM Mono, Playfair Display, Space Grotesk, Caveat (Non-render-blocking) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://leetcard.jacoblin.cool">
   <link
     rel="preload"
     as="style"
@@ -3175,7 +3183,7 @@
             Bhagubhai Mafatlal Polytechnic &amp; College of Engineering, Mumbai, Maharashtra, India. Welcome to my interactive developer web portfolio.
           </p>
           <p class="bio-body">
-            My work focuses on <strong>applied machine learning</strong>, <strong>cybersecurity forensics</strong>,
+            Currently working as a <strong>Web &amp; Automation Developer</strong> at <a href="https://www.jaintechimportexport.com/" target="_blank" rel="noopener noreferrer" style="color:var(--text-primary);text-decoration:underline;text-underline-offset:3px;"><strong>Jain Tech Import Export</strong></a>, my work focuses on <strong>applied machine learning</strong>, <strong>cybersecurity forensics</strong>,
             <strong>quantitative risk modelling</strong>, and <strong>autonomous multi-agent pipelines</strong>. Whether
             engineering zero-trust pre-execution security firewalls for AI coding agents (Runner Up @ VJTI Cognition Next&apos;26),
             forecasting Antarctic sea-ice drift for Smart India Hackathon, identifying frame-level synthetic artifacts
@@ -3618,6 +3626,34 @@
           <button type="button" class="grow-btn" data-plant-word="Pixel Y"
             style="margin-top: 18px; align-self: flex-start;">
             Plant &ldquo;Pixel Y&rdquo; &#8593;
+          </button>
+        </div>
+
+        <div class="lead-card reveal delay-1">
+          <div>
+            <div class="lead-role stem">Industry Experience &middot; Web &amp; Automation</div>
+            <h3 class="lead-title">Jain Tech Import Export</h3>
+            <p class="lead-body">Working as a <strong>Web &amp; Automation Developer</strong> at <a href="https://www.jaintechimportexport.com/" target="_blank" rel="noopener noreferrer" style="color:var(--text-primary);text-decoration:underline;text-underline-offset:3px;"><strong>jaintechimportexport.com</strong></a> &mdash; engineering responsive web experiences, technical SEO architecture, and automated lead-capture &amp; operational workflows.</p>
+          </div>
+          <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <button type="button" class="grow-btn" data-plant-word="JainTech" style="color: var(--stem);">
+              Plant &ldquo;JainTech&rdquo; &#8593;
+            </button>
+            <a href="https://www.jaintechimportexport.com/" target="_blank" rel="noopener noreferrer" class="grow-btn" style="text-decoration: none;">
+              Visit Site &#8599;
+            </a>
+          </div>
+        </div>
+
+        <div class="lead-card reveal delay-2">
+          <div>
+            <div class="lead-role">Event Volunteer &middot; Certificate of Participation</div>
+            <h3 class="lead-title">ALT EFF 2026</h3>
+            <p class="lead-body">Recognized with a <strong>Certificate of Participation</strong> as an <strong>Event Volunteer</strong> at the <strong>All Living Things Environmental Film Festival (ALT EFF) 2026</strong>, certified by Festival Director Kunal Khanna for on-ground execution, coordination, and community outreach.</p>
+          </div>
+          <button type="button" class="grow-btn" data-plant-word="ALT EFF"
+            style="margin-top: 18px; align-self: flex-start;">
+            Plant &ldquo;ALT EFF&rdquo; &#8593;
           </button>
         </div>
       </div>
@@ -4394,10 +4430,10 @@
       // Check custom thumbnail in audio folder
       function checkCustomThumbnail() {
         var img = new Image();
-        img.src = './audio/cover.jpg';
+        img.src = './audio/cover.webp';
         img.onload = function () {
           if (thumbSlot) {
-            thumbSlot.innerHTML = '<img src="./audio/cover.jpg" alt="Lo-fi vinyl cover art" class="vinyl-spinning" style="width:80px;height:80px;border-radius:50%;object-fit:cover;border:3px solid var(--border);display:block;"><div style="position:absolute;z-index:10;width:20px;height:20px;background:var(--bg-surface);border:3px solid var(--border);border-radius:50%;top:30px;left:30px;"></div>';
+            thumbSlot.innerHTML = '<img src="./audio/cover.webp" alt="Lo-fi vinyl cover art" width="80" height="80" loading="lazy" decoding="async" class="vinyl-spinning" style="width:80px;height:80px;border-radius:50%;object-fit:cover;border:3px solid var(--border);display:block;"><div style="position:absolute;z-index:10;width:20px;height:20px;background:var(--bg-surface);border:3px solid var(--border);border-radius:50%;top:30px;left:30px;"></div>';
           }
         };
         img.onerror = function () { };
@@ -4457,10 +4493,12 @@
         playChord();
         clearInterval(synthInterval);
         synthInterval = setInterval(playChord, 3200);
+        startFakeProgress();
       }
 
       function stopWebAudioSynth() {
         clearInterval(synthInterval);
+        clearInterval(fakeProgressInterval);
         isWebAudioMode = false;
       }
 
@@ -4572,15 +4610,19 @@
         playTrack(true);
       });
 
-      // Simulated progress when in synth mode
+      // Simulated progress when in synth mode (runs only while synth is active)
       var fakeCur = 0;
-      setInterval(function () {
-        if (isPlaying && isWebAudioMode) {
-          fakeCur = (fakeCur + 1) % tracks[trackIndex].duration;
-          if (curTimeEl) curTimeEl.textContent = fmtTime(fakeCur);
-          if (seekSlider) seekSlider.value = (fakeCur / tracks[trackIndex].duration) * 100;
-        }
-      }, 1000);
+      var fakeProgressInterval = null;
+      function startFakeProgress() {
+        clearInterval(fakeProgressInterval);
+        fakeProgressInterval = setInterval(function () {
+          if (isPlaying && isWebAudioMode) {
+            fakeCur = (fakeCur + 1) % tracks[trackIndex].duration;
+            if (curTimeEl) curTimeEl.textContent = fmtTime(fakeCur);
+            if (seekSlider) seekSlider.value = (fakeCur / tracks[trackIndex].duration) * 100;
+          }
+        }, 1000);
+      }
 
       if (seekSlider) {
         seekSlider.addEventListener('input', function () {
